@@ -1,0 +1,13 @@
+{
+  "challenge_module": "IMO2026.Q1.problem",
+  "solution_module": "IMO2026.Q1.solution",
+  "theorem_names": [
+    "statement_a_termination",
+    "statement_a_unique_large",
+    "statement_b_invariance",
+    "terminal_value_eq_Mval",
+    "Mval_gt_one"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
